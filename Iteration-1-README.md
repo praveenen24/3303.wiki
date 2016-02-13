@@ -1,7 +1,3 @@
-# 3303
-
-##Iteration 1
-
 This project consists of three java files; Client.java, Server.java and ErrorSimulator.java.
 The system is able to perform a simple TFTP file transfer, allowing a client to either read from or write to a file on the server.
 For this iteration, it is assumed that no errors occur.
